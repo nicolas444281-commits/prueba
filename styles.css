@@ -1,0 +1,462 @@
+/* styles.css */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #F5F7FA; /* 60% */
+  color: #1F3A5F;
+  line-height: 1.5;
+}
+
+/* Encabezado y Navegación (30% Azul Oscuro) */
+.encabezado-principal {
+  background-color: #1F3A5F;
+  color: #FFFFFF;
+  padding: 16px 0;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.encabezado-principal h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.subtitulo-perfil {
+  display: block;
+  font-size: 0.9rem;
+  color: #DCE4EE;
+  margin-top: 4px;
+}
+
+.barra-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.menu-navegacion ul {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+}
+
+.menu-navegacion a {
+  display: inline-block;
+  text-decoration: none;
+  color: #FFFFFF;
+  background-color: #162B47;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  border: 2px solid transparent;
+}
+
+.menu-navegacion a:hover,
+.menu-navegacion a:focus {
+  border-color: #F57C00;
+}
+
+.menu-navegacion a.activo {
+  background-color: #F57C00; /* 10% Naranja */
+  color: #FFFFFF;
+}
+
+/* Botones (10% Naranja para acciones principales) */
+.btn-naranja {
+  display: inline-block;
+  background-color: #F57C00;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 6px;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  min-height: 48px;
+}
+
+.btn-naranja:hover,
+.btn-naranja:focus {
+  background-color: #D96B00;
+}
+
+.btn-secundario {
+  display: inline-block;
+  background-color: #FFFFFF;
+  color: #1F3A5F;
+  border: 2px solid #1F3A5F;
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  min-height: 48px;
+}
+
+.btn-secundario:hover,
+.btn-secundario:focus {
+  background-color: #E6ECF5;
+}
+
+.btn-bloque {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* Tarjetas Oscuras (30% Azul Oscuro) */
+.tarjeta-oscura {
+  background-color: #1F3A5F;
+  color: #FFFFFF;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.tarjeta-oscura h3,
+.tarjeta-oscura h4 {
+  margin-bottom: 8px;
+  font-size: 1.15rem;
+}
+
+.tarjeta-oscura p {
+  color: #E8EEF5;
+  margin-bottom: 14px;
+}
+
+/* Tarjeta de Alerta / Sugerencia IA (Borde Naranja 10%) */
+.tarjeta-ia {
+  background-color: #FFFFFF;
+  border: 3px solid #F57C00;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.etiqueta-ia {
+  display: inline-block;
+  background-color: #F57C00;
+  color: #FFFFFF;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.mensaje-ia {
+  font-size: 1.1rem;
+  margin-bottom: 14px;
+  color: #1F3A5F;
+}
+
+.acciones-ia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.acciones-ia button {
+  flex: 1 1 auto;
+}
+
+.detalle-ia {
+  background-color: #F5F7FA;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #C8D3E0;
+}
+
+.detalle-ia summary {
+  font-weight: bold;
+  cursor: pointer;
+  color: #1F3A5F;
+}
+
+.detalle-ia p {
+  margin-top: 8px;
+  font-size: 0.95rem;
+  color: #1F3A5F;
+}
+
+/* Barra de progreso */
+.bloque-progreso {
+  background-color: #FFFFFF;
+  padding: 18px;
+  border-radius: 8px;
+  border: 1px solid #D0D9E6;
+  margin-bottom: 20px;
+}
+
+.bloque-progreso h2 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.info-progreso {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.barra-fondo {
+  width: 100%;
+  height: 16px;
+  background-color: #D0D9E6;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.barra-relleno {
+  height: 100%;
+  background-color: #F57C00;
+}
+
+/* =========================================
+   PANTALLA 1: Estudiantes (Móvil máx 420px)
+   ========================================= */
+body.vista-movil {
+  max-width: 420px;
+  margin: 0 auto;
+  border-left: 1px solid #D0D9E6;
+  border-right: 1px solid #D0D9E6;
+  min-height: 100vh;
+  padding-bottom: 84px;
+}
+
+.contenido-movil {
+  padding-top: 20px;
+}
+
+.seccion-cursos h3,
+.seccion-timeline h3 {
+  font-size: 1.15rem;
+  margin-bottom: 12px;
+}
+
+/* Línea de tiempo */
+.linea-tiempo {
+  list-style: none;
+  background-color: #FFFFFF;
+  padding: 18px;
+  border-radius: 8px;
+  border: 1px solid #D0D9E6;
+}
+
+.paso {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  position: relative;
+  padding-bottom: 18px;
+}
+
+.paso:last-child {
+  padding-bottom: 0;
+}
+
+.paso::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 22px;
+  bottom: 0;
+  width: 2px;
+  background-color: #C8D3E0;
+}
+
+.paso:last-child::before {
+  display: none;
+}
+
+.punto {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #C8D3E0;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.paso.completado .punto {
+  background-color: #1F3A5F;
+}
+
+.paso.activo .punto {
+  background-color: #F57C00;
+  box-shadow: 0 0 0 4px #FDE2C4;
+}
+
+.texto-paso strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.texto-paso small {
+  color: #4A607A;
+  font-size: 0.85rem;
+}
+
+/* Menú inferior fijo */
+.menu-inferior-fijo {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 420px;
+  background-color: #1F3A5F;
+  padding: 10px 12px;
+  z-index: 100;
+}
+
+.menu-inferior-fijo ul {
+  justify-content: space-between;
+}
+
+.menu-inferior-fijo li {
+  flex: 1;
+  text-align: center;
+}
+
+.menu-inferior-fijo a {
+  display: block;
+  padding: 10px 6px;
+  font-size: 0.85rem;
+}
+
+/* =========================================
+   PANTALLA 2: Profesionales (Computadora)
+   ========================================= */
+.rejilla-profesional {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 24px;
+  padding-top: 28px;
+  padding-bottom: 40px;
+}
+
+.columna-principal h2 {
+  margin-bottom: 16px;
+  font-size: 1.4rem;
+}
+
+.rejilla-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.rejilla-tarjetas .tarjeta-oscura {
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.etiqueta-puesto {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: #DCE4EE;
+  margin-bottom: 8px;
+}
+
+/* =========================================
+   PANTALLA 3: Cambio de sector (Letra grande)
+   ========================================= */
+body.vista-accesible {
+  font-size: 1.25rem;
+}
+
+body.vista-accesible h1 {
+  font-size: 2rem;
+}
+
+body.vista-accesible h2 {
+  font-size: 1.65rem;
+  margin-bottom: 12px;
+}
+
+body.vista-accesible h3 {
+  font-size: 1.4rem;
+}
+
+body.vista-accesible .btn-naranja,
+body.vista-accesible .btn-secundario {
+  font-size: 1.2rem;
+  padding: 16px 24px;
+  min-height: 56px;
+}
+
+body.vista-accesible .menu-navegacion a {
+  font-size: 1.15rem;
+  padding: 14px 20px;
+}
+
+.contenido-accesible {
+  max-width: 840px;
+  padding-top: 28px;
+  padding-bottom: 48px;
+}
+
+.intro-reconversion {
+  background-color: #FFFFFF;
+  padding: 24px;
+  border-radius: 8px;
+  border: 2px solid #1F3A5F;
+  margin-bottom: 24px;
+}
+
+.numero-paso {
+  display: inline-block;
+  background-color: #F57C00;
+  color: #FFFFFF;
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+/* =========================================
+   Responsive
+   ========================================= */
+@media (max-width: 860px) {
+  .rejilla-profesional {
+    grid-template-columns: 1fr;
+  }
+
+  .rejilla-tarjetas {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .barra-superior {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu-escritorio ul {
+    flex-wrap: wrap;
+  }
+}

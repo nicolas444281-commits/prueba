@@ -1,0 +1,91 @@
+<!-- pantalla2.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Profesionales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="vista-escritorio">
+
+  <header class="encabezado-principal">
+    <div class="contenedor barra-superior">
+      <div>
+        <h1>Conecta Empleo</h1>
+        <span class="subtitulo-perfil">Portal para Profesionales</span>
+      </div>
+      <nav class="menu-navegacion menu-escritorio" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Estudiantes</a></li>
+          <li><a href="pantalla2.html" class="activo">Profesionales</a></li>
+          <li><a href="pantalla3.html">Cambio Sector</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="contenedor rejilla-profesional">
+    <aside class="columna-lateral">
+      <section class="tarjeta-oscura">
+        <h2>Especialización Activa</h2>
+        <p>Arquitectura de Software y Liderazgo Técnico</p>
+        <div class="info-progreso">
+          <span>Nivel de dominio</span>
+          <strong>75%</strong>
+        </div>
+        <div class="barra-fondo" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+          <div class="barra-relleno" style="width: 75%;"></div>
+        </div>
+      </section>
+
+      <section class="tarjeta-ia">
+        <span class="etiqueta-ia">Sugerencia de IA (simulación)</span>
+        <p class="mensaje-ia">Certificación recomendada: <strong>Cloud & DevOps</strong></p>
+        <div class="acciones-ia">
+          <button type="button" class="btn-naranja">Aceptar</button>
+          <button type="button" class="btn-secundario">Descartar</button>
+        </div>
+        <details class="detalle-ia">
+          <summary>¿Por qué me lo sugieres?</summary>
+          <p>Las vacantes senior en tu área incrementaron en un 40% el requisito de despliegue automatizado en la nube.</p>
+        </details>
+      </section>
+    </aside>
+
+    <section class="columna-principal">
+      <h2>Vacantes alineadas a tu experiencia</h2>
+      <div class="rejilla-tarjetas">
+        <article class="tarjeta-oscura">
+          <span class="etiqueta-puesto">Tiempo Completo · Híbrido</span>
+          <h3>Líder Técnico Backend</h3>
+          <p>Diseño de microservicios escalables, mentoría de equipos ágiles y optimización de bases de datos de alto tráfico.</p>
+          <button type="button" class="btn-naranja">Postular ahora</button>
+        </article>
+
+        <article class="tarjeta-oscura">
+          <span class="etiqueta-puesto">Tiempo Completo · Remoto</span>
+          <h3>Arquitecto de Soluciones Cloud</h3>
+          <p>Definición de infraestructura segura, integración continua y gobierno de datos empresariales.</p>
+          <button type="button" class="btn-naranja">Postular ahora</button>
+        </article>
+
+        <article class="tarjeta-oscura">
+          <span class="etiqueta-puesto">Contrato · Presencial</span>
+          <h3>Especialista en Ingeniería de Datos</h3>
+          <p>Construcción de pipelines ETL, modelado dimensional y soporte analítico para dirección ejecutiva.</p>
+          <button type="button" class="btn-naranja">Postular ahora</button>
+        </article>
+
+        <article class="tarjeta-oscura">
+          <span class="etiqueta-puesto">Tiempo Completo · Híbrido</span>
+          <h3>Product Owner Técnico</h3>
+          <p>Gestión de backlog, priorización de entregables y articulación entre negocio y desarrollo.</p>
+          <button type="button" class="btn-naranja">Postular ahora</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

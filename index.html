@@ -1,0 +1,97 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Estudiantes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="vista-movil">
+
+  <header class="encabezado-principal">
+    <div class="contenedor">
+      <h1>Conecta Empleo</h1>
+      <span class="subtitulo-perfil">Perfil: Estudiante</span>
+    </div>
+  </header>
+
+  <main class="contenedor contenido-movil">
+    <section class="bloque-progreso">
+      <h2>Mi ruta de desarrollo</h2>
+      <div class="info-progreso">
+        <span>Avance general</span>
+        <strong>50%</strong>
+      </div>
+      <div class="barra-fondo" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+        <div class="barra-relleno" style="width: 50%;"></div>
+      </div>
+    </section>
+
+    <section class="tarjeta-ia">
+      <span class="etiqueta-ia">Sugerencia de IA (simulación)</span>
+      <p class="mensaje-ia">Te faltan: <strong>Excel y SQL</strong></p>
+      <div class="acciones-ia">
+        <button type="button" class="btn-naranja">Aceptar</button>
+        <button type="button" class="btn-secundario">Editar</button>
+        <button type="button" class="btn-secundario">Descartar</button>
+      </div>
+      <details class="detalle-ia">
+        <summary>¿Por qué me lo sugieres?</summary>
+        <p>El 85% de las prácticas preprofesionales en análisis de datos y gestión solicitan dominio intermedio de hojas de cálculo y consultas básicas en bases de datos.</p>
+      </details>
+    </section>
+
+    <section class="seccion-cursos">
+      <h3>Cursos recomendados</h3>
+      <article class="tarjeta-oscura">
+        <h4>Excel para Análisis de Datos</h4>
+        <p>Tablas dinámicas, funciones lógicas y gráficos ejecutivos. Duración: 4 semanas.</p>
+        <a href="#curso-excel" class="btn-naranja btn-bloque">Ver más</a>
+      </article>
+
+      <article class="tarjeta-oscura">
+        <h4>Fundamentos de SQL desde Cero</h4>
+        <p>Consultas SELECT, filtros, agrupaciones y cruces de tablas relacionales. Duración: 5 semanas.</p>
+        <a href="#curso-sql" class="btn-naranja btn-bloque">Ver más</a>
+      </article>
+    </section>
+
+    <section class="seccion-timeline">
+      <h3>Estado de mi postulación</h3>
+      <ol class="linea-tiempo">
+        <li class="paso completado">
+          <span class="punto"></span>
+          <div class="texto-paso">
+            <strong>Enviada</strong>
+            <small>10 Dic - Practicante de Operaciones</small>
+          </div>
+        </li>
+        <li class="paso activo">
+          <span class="punto"></span>
+          <div class="texto-paso">
+            <strong>En revisión</strong>
+            <small>Evaluación de perfil técnico</small>
+          </div>
+        </li>
+        <li class="paso pendiente">
+          <span class="punto"></span>
+          <div class="texto-paso">
+            <strong>Entrevista</strong>
+            <small>Pendiente de programación</small>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <nav class="menu-navegacion menu-inferior-fijo" aria-label="Navegación principal">
+    <ul>
+      <li><a href="index.html" class="activo">Estudiantes</a></li>
+      <li><a href="pantalla2.html">Profesionales</a></li>
+      <li><a href="pantalla3.html">Cambio Sector</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>
